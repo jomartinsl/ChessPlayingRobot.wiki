@@ -8,7 +8,7 @@ The chess playing robot is a project from the Western University of Applied Scie
 This wiki will cover the nessesary components to give a understandable picture on how to create a project like this. 
 
 ## Getting started
-This project will take place in a linux computer. ROS only works with linux and its much better when you are going to work with robotarms and such things. The programming language is Python, VScode. 
+This project will take place in a linux computer. ROS only works with linux and its much better when you are going to work with robotarms and such things. The programming language is Python, in the VScode application. 
 
 
 ## DGT board
@@ -19,7 +19,7 @@ For VScode, there is some requirements you have to install through the python te
 
 
 ## For the UR5e robot
-Connecting the UR5e to python can be a bit tricky. You are going to connect to the same WIFI as the robotarm is connected to. In my code-set, I have my spesefic ip adress, so that will have to change. 
+Connecting the UR5e to python can be a bit tricky. You are going to connect to the same WIFI as the robotarm is connected to. In my code-set, I have my spesific ip adress, so that will have to change. 
 The gripper information will be found at this webside: https://sdurobotics.gitlab.io/ur_rtde/guides/guides.html#use-with-robotiq-gripper
 
 ## Chess engine
