@@ -18,9 +18,16 @@ To get the communication between Python and the dgt chess board you can check ou
 For VScode, there is some requirements you have to install through the python terminal: pip install pyee==0.1.0, pyserial==2.7 and wheel==0.24.0
 
 
+## For the UR5e robot
+Connecting the UR5e to python can be a bit tricky. You are going to connect to the same WIFI as the robotarm is connected to. In my code-set, I have my spesefic ip adress, so that will have to change. 
+The gripper information will be found at this webside: https://sdurobotics.gitlab.io/ur_rtde/guides/guides.html#use-with-robotiq-gripper
+
+## Chess engine
+This is the chess engine github profile which I got the engine for my project from: https://github.com/ScierKnave/chess_bot
+This is the API for the chess library: https://python-chess.readthedocs.io/en/latest/core.html
+The API for the chess library explain everything you need to know about how to get UCI or how to push a move and everything chessrelated to the chessboard and chess. 
 
 
-To start with, you need
 
 
 
