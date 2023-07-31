@@ -15,7 +15,7 @@ This project will take place in a linux computer. ROS only works with linux and 
 Get the DGT-board : https://digitalgametechnology.com/products/home-use-e-boards. 
 To get the communication between Python and the dgt chess board you can check out :https://github.com/niklasf/python-asyncdgt/blob/master/README.rst
 The connection code `dgt = asyncdgt.auto_connect(loop, ["/dev/ttyACM*"])`, this get's the board status. 
-remember to: `import asyncdgt`
+Remember to: `import asyncdgt`
 
 For VScode, there is some requirements you have to install through the python terminal: pip install pyee==0.1.0, pyserial==2.7 and wheel==0.24.0
 
