@@ -15,7 +15,7 @@ This project will take place in a linux computer. ROS only works with linux and 
 Get the DGT-board : https://digitalgametechnology.com/products/home-use-e-boards. 
 To get the communication between Python and the dgt chess board you can check out :https://github.com/niklasf/python-asyncdgt/blob/master/README.rst
 The connection code `dgt = asyncdgt.auto_connect(loop, ["/dev/ttyACM*"])`, this get's the board status. 
-Remember to: `import asyncdgt`
+Remember to: `import asyncdgt` and àsyncio`.
 
 For VScode, there is some requirements you have to install through the python terminal: pip install pyee==0.1.0, pyserial==2.7 and wheel==0.24.0
 
@@ -25,7 +25,7 @@ Connecting the UR5e to python can be a bit tricky. You are going to connect to t
 The gripper information will be found at this webside: https://sdurobotics.gitlab.io/ur_rtde/guides/guides.html#use-with-robotiq-gripper
 
 ### Chess engine
-This is the chess engine github profile which I got the engine for my project from: https://github.com/ScierKnave/chess_bot
+This is the chess engine github profile which I got the engine for my project from: https://github.com/ScierKnave/chess_bot. This github gives a engine that does play chess against you, except you have to type in the different moves. 
 This is the API for the chess library: https://python-chess.readthedocs.io/en/latest/core.html
 The API for the chess library explain everything you need to know about how to get UCI or how to push a move and everything chessrelated to the chessboard and chess. 
 
