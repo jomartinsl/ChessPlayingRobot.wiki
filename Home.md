@@ -14,7 +14,8 @@ This project will take place in a linux computer. ROS only works with linux and 
 ### DGT board
 * Get the DGT-board : https://digitalgametechnology.com/products/home-use-e-boards. 
 To get the communication between Python and the dgt chess board you can check out:
-* https://github.com/niklasf/python-asyncdgt/blob/master/README.rst
+* https://github.com/niklasf/python-asyncdgt/blob/master/README.rst.
+
 The connection code `dgt = asyncdgt.auto_connect(loop, ["/dev/ttyACM*"])`, this get's the board status. 
 Remember to: `import asyncdgt` and àsyncio`.
 
