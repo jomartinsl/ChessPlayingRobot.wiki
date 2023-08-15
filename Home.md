@@ -12,7 +12,8 @@ This project will take place in a linux computer. ROS only works with linux and 
 
 
 ### DGT board
-* Get the DGT-board : https://digitalgametechnology.com/products/home-use-e-boards. 
+* Get the DGT-board : https://digitalgametechnology.com/products/home-use-e-boards.
+ 
 To get the communication between Python and the dgt chess board you can check out:
 * https://github.com/niklasf/python-asyncdgt/blob/master/README.rst.
 
@@ -23,9 +24,12 @@ For VScode, there is some requirements you have to install through the python te
 
 
 ### For the UR5e robot
+
 Connecting the UR5e to python can be a bit tricky. You are going to connect to the same WIFI as the robotarm is connected to. In my code-set, I have my spesific ip adress, so that will have to change. 
+
 The gripper information will be found at this webpage: 
 * https://sdurobotics.gitlab.io/ur_rtde/guides/guides.html#use-with-robotiq-gripper. 
+
 And for the robotarm itself, you can find all the commands for movement, and get.TCPPosition to get.ActualJoints at this webpage:
 * https://sdurobotics.gitlab.io/ur_rtde/api/api.html
 
