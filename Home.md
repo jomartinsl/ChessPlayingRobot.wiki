@@ -29,6 +29,26 @@ The gripper information will be found at this webpage:
 And for the robotarm itself, you can find all the commands for movement, and get.TCPPosition to get.ActualJoints at this webpage:
 * https://sdurobotics.gitlab.io/ur_rtde/api/api.html
 
+To get the tcp position for the robot (tcp = tool centre point) you have to implement all the important code parts. 
+First you need the `robotiq_gripper_control.py`, `robotiq_gripper.py` and `robotiq_preamble.py`. 
+If you are going to move or get anything of information from the ur5e-robotarm you need: 
+
+`from rtde_control import RTDEControlInterface as RTDEControl`
+
+`from rtde_receive import RTDEReceiveInterface as RTDEReceive`
+
+`from robotiq_gripper_control import RobotiqGripper`
+
+and in the code you are writing you need:
+
+`rtde_c = RTDEControl("172.31.1.144")`
+
+`rtde_r = RTDEReceive("172.31.1.144")`
+  
+`gripper = RobotiqGripper(self.rtde_c)`
+
+and for the actuall get the TCP: `tcpPos = rtde_r.getTargetTCPPose()`
+
 ### Chess engine
 * This is the chess engine github profile which I got the engine for my project from: https://github.com/ScierKnave/chess_bot. This github gives a engine that does play chess against you, except you have to type in the different moves. 
 * This is the API for the chess library: https://python-chess.readthedocs.io/en/latest/core.html
