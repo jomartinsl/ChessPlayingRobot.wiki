@@ -20,7 +20,10 @@ To get the communication between Python and the dgt chess board you can check ou
 The connection code `dgt = asyncdgt.auto_connect(loop, ["/dev/ttyACM*"])`, this get's the board status. 
 Remember to: `import asyncdgt` and àsyncio`.
 
-For VScode, there is some requirements you have to install through the python terminal: pip install pyee==0.1.0, pyserial==2.7 and wheel==0.24.0
+For VScode, there is some requirements you have to install through the python terminal: 
+pip install pyee==0.1.0, 
+pip install pyserial==2.7, 
+pip install wheel==0.24.0
 
 
 ### For the UR5e robot
