@@ -2,7 +2,6 @@
 For å stoppe roboten i en bevegelse kan man bruke servoStop() eller speedStop() for speed. Link til kilde: https://sdurobotics.gitlab.io/ur_rtde/faq/faq.html
 <br>
 <br>
-<br>
 ## 1.
 For å laste ned ur_rtde og er på linux datamaskin/ubuntu, last ned disse:
 - sudo add-apt-repository ppa:sdurobotics/ur-rtde
@@ -41,12 +40,18 @@ Roboten vil ikke bevege seg når jeg gir den et program den skal kjøre. Selv om
 <br>
 
 ### Løsning
-Jeg må bare vente i en evighet før den har lyst å fullføre oppgaven. Etter den har fullført er den tilbake til normalen og jeg kan kjøre den på nytt eller la være.
+Jeg må bare vente i en evighet før den har lyst å fullføre oppgaven. Etter den har fullført er den tilbake til normalen og jeg kan kjøre den på nytt eller la være. 
+<br>
 
 ## 4.
 Det virker som om datamaskinen/ubuntu'en bruker veldig lang tid på å koble seg til UR5e roboten. Dette er litt uforståelig.
 <br>
 Hvertfall har jeg fått roboten til å bevege seg med den ene testfilen som heter forcemode.py. Da beveger den seg bare veldig sakte rett ned og opp. Hvis den treffer på noe vil den automatisk gi etter og stoppe bevegelsen og heller følge den nye krafter den kommer borti.
+
+Hei
+Hei
+
+Hei
 
 
 
