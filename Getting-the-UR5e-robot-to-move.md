@@ -48,5 +48,9 @@ Det virker som om datamaskinen/ubuntu'en bruker veldig lang tid på å koble seg
 <br>
 Hvertfall har jeg fått roboten til å bevege seg med den ene testfilen som heter forcemode.py. Da beveger den seg bare veldig sakte rett ned og opp. Hvis den treffer på noe vil den automatisk gi etter og stoppe bevegelsen og heller følge den nye krafter den kommer borti.
 
-
+## 5. 
+### Lager forskjellige punkter som er trygge å bevege robotarmen til:
+![image](https://github.com/jomartinsl/ChessPlayingRobot/assets/131768274/40f453b1-377f-49f2-b7e8-9fa49fcb1a55)
+<br>
+Siden denne ganger har jeg tenkt til å lage ett referansepunkt, slik at jeg kan bygge opp alt av forskjellige robot-posisjoner utfra dette punktet.
 
