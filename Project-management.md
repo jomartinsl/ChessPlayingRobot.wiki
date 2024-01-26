@@ -11,7 +11,7 @@
 * (10) Lage en 'capture' metode slik at brikkene ikke krasjer (0%)
 * (11) Lage metode for spesielle trekk: en passant, castling, promotion (0%)
 * (12) Ved promotion, vite hvor dronning er, evt. løper, rook eller hest (0%)
+<br>
 
-
-#### Current priotity
+### Current priotity:
 Gjøre punkt 2 og 3, mulig 4 kan også bli gjort. **_Due 02.02.24_**
