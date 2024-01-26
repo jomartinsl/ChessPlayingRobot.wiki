@@ -14,4 +14,4 @@
 <br>
 
 ### Current priotity:
-Gjøre punkt 2 og 3, mulig 4 kan også bli gjort. **_Due 02.02.24_**
+Gjøre punkt (2) og (3), mulig (4). **_Due 02.02.24_**
