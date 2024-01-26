@@ -40,7 +40,7 @@ Roboten vil ikke bevege seg når jeg gir den et program den skal kjøre. Selv om
 <br>
 
 ### Løsning
-Jeg må bare vente i en evighet før den har lyst å fullføre oppgaven. Etter den har fullført er den tilbake til normalen og jeg kan kjøre den på nytt eller la være. 
+Jeg måtte skru VM-Ware av og på igjen. Det er mulig det er garbage som hadde samlet seg opp i systemet. Den fungerer som det skal nå. 
 <br>
 
 ## 4.
