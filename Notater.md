@@ -48,10 +48,10 @@ Det virker som om datamaskinen/ubuntu'en bruker veldig lang tid på å koble seg
 <br>
 Hvertfall har jeg fått roboten til å bevege seg med den ene testfilen som heter forcemode.py. Da beveger den seg bare veldig sakte rett ned og opp. Hvis den treffer på noe vil den automatisk gi etter og stoppe bevegelsen og heller følge den nye krafter den kommer borti.
 
-Hei
-Hei
+Hei 1
+Hei 2 
 
-Hei
+Hei 3
 
 
 
