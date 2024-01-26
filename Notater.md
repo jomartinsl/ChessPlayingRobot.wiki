@@ -3,12 +3,15 @@ For å stoppe roboten i en bevegelse kan man bruke servoStop() eller speedStop()
 <br>
 <br>
 <br>
+## 1.
 For å laste ned ur_rtde og er på linux datamaskin/ubuntu, last ned disse:
 - sudo add-apt-repository ppa:sdurobotics/ur-rtde
 - sudo apt-get update
 - sudo apt install librtde librtde-dev
 
 <br>
+
+## 2.
 Gjennomførte alle steg på denne nettsiden: https://sdurobotics.gitlab.io/ur_rtde/guides/guides.html
 <br>
 <br>
@@ -26,6 +29,32 @@ Har connection med roboten også. Pinget 172.31.1.144
 <br>
 <br>
 Fikk connection og tilgang til å styre roboten. Eneste problemet er at etter jeg har kjørt en kode, ser det ut som den ikke har lyst å kjøre flere koder etter hverandre. Kan være det er fordi den ikke får avsluttet det forrige programmet eller at den rett og slett har mistet connection.
+<br>
+
+## 3.
+
+Bruker disse innstillingene på nettverket på den virtuelle datamaskinen jeg bruker for å snakke med roboten:
+<br>
+![image](https://github.com/jomartinsl/ChessPlayingRobot/assets/131768274/9e35110a-3ac4-42e6-b7df-e9ccb277a5df)
+<br>
+<br>
+<br>
+
+### Problem
+Roboten vil ikke bevege seg når jeg gir den et program den skal kjøre. Selv om jeg har pinget den og recived connection står den bare å loader slik som dette: 
+<br>
+![image](https://github.com/jomartinsl/ChessPlayingRobot/assets/131768274/68f0632f-5bc1-445e-9c8e-16dd4676b5a2)
+<br>
+
+### Løsning
+Jeg må bare vente i en evighet før den har lyst å fullføre oppgaven. Etter den har fullført er den tilbake til normalen og jeg kan kjøre den på nytt eller la være.
+
+## 4.
+Det virker som om datamaskinen/ubuntu'en bruker veldig lang tid på å koble seg til UR5e roboten. Dette er litt uforståelig.
+<br>
+Hvertfall har jeg fått roboten til å bevege seg med den ene testfilen som heter forcemode.py. Da beveger den seg bare veldig sakte rett ned og opp. Hvis den treffer på noe vil den automatisk gi etter og stoppe bevegelsen og heller følge den nye krafter den kommer borti.
+
+
 
 
 
