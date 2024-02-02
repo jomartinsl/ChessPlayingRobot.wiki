@@ -55,12 +55,14 @@ Hvertfall har jeg fått roboten til å bevege seg med den ene testfilen som hete
 Siden denne ganger har jeg tenkt til å lage ett referansepunkt, slik at jeg kan bygge opp alt av forskjellige robot-posisjoner utfra dette punktet.
 <br>
 <br>
-## 6. 
+## 6.
+<br>
 Mistet forbindelse med ur5 roboten. Etter mye feilsøking endte jeg opp med å endre på VM settingsene. "Edit virtual machine settings" -> "Network Adapter" -> "Configure Adapters" -> Dermed huke vekk alle 'checkboxes' utenom "Killer 3100G 2.5 Gigabit Ethernet Controller" skal være på. Så fungerte det.
 <br>
-Bruker python-scriptet yygetSafeMove.py for å finne alle de riktige posisjonene. Her ikke kommet så langt at jeg har fått kontroll på posisjonene enda. Har en god plan på hvordan jeg skal organisere sjakkbrettet med transformasjonsmatriser. Slik at jeg uansett med hjelp av en lengde vil finne ut hvor brettet er selv om den har rotert seg. Jeg håper jeg bare trenger to punkter, dermed vil jeg ha et python-script som drar en linje mellom de to punktene og dermed kan opprette en 8x8 grid utifra det. Det er fordi brettet er kvadratisk med like lange sider. 
 <br>
-Må finne en måte å få forbindelse mellom datamaskin og ur5 roboten igjen 02.02.2024. Tid 17.00
+Bruker python-scriptet yygetSafeMove.py for å finne alle de riktige posisjonene. Her ikke kommet så langt at jeg har fått kontroll på posisjonene enda. Har en god plan på hvordan jeg skal organisere sjakkbrettet med transformasjons matriser. Slik at jeg uansett med hjelp av en lengde vil finne ut hvor brettet er selv om den har rotert seg. Jeg håper jeg bare trenger to punkter, dermed vil jeg ha et python-script som drar en linje mellom de to punktene og dermed kan opprette en 8x8 grid utfra det. Det er fordi brettet er kvadratisk med like lange sider. 
+<br>
+
 
 
 
