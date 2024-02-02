@@ -53,4 +53,24 @@ Hvertfall har jeg fått roboten til å bevege seg med den ene testfilen som hete
 ![image](https://github.com/jomartinsl/ChessPlayingRobot/assets/131768274/40f453b1-377f-49f2-b7e8-9fa49fcb1a55)
 <br>
 Siden denne ganger har jeg tenkt til å lage ett referansepunkt, slik at jeg kan bygge opp alt av forskjellige robot-posisjoner utfra dette punktet.
+<br>
+<br>
+## 6. 
+Får ikke koblet til robotarmen lengre, feilmelding: 
+<br>
+rocotics@ubuntu:~/Desktop/ChessPlayingRobot-main/testing$ ping 172.31.1.144
+PING 172.31.1.144 (172.31.1.144) 56(84) bytes of data.
+From 172.31.1.145 icmp_seq=1 Destination Host Unreachable
+
+^C
+--- 172.31.1.144 ping statistics ---
+10 packets transmitted, 0 received, +1 errors, 100% packet loss, time 9221ms
+pipe 4
+<br>
+<br>
+<br>
+<br>
+Bruker python-scriptet yygetSafeMove.py for å finne alle de riktige posisjonene. Her ikke kommet så langt at jeg har fått kontroll på posisjonene enda. Har en god plan på hvordan jeg skal organisere sjakkbrettet med transformasjonsmatriser. Slik at jeg uansett med hjelp av en lengde vil finne ut hvor brettet er selv om den har rotert seg. Jeg håper jeg bare trenger to punkter, dermed vil jeg ha et python-script som drar en linje mellom de to punktene og dermed kan opprette en 8x8 grid utifra det. Det er fordi brettet er kvadratisk med like lange sider. 
+<br>
+Må finne en måte å få forbindelse mellom datamaskin og ur5 roboten igjen 02.02.2024. Tid 17.00
 
