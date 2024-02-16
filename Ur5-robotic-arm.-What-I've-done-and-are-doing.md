@@ -63,7 +63,6 @@ Mistet forbindelse med ur5 roboten. Etter mye feilsøking endte jeg opp med å e
 Bruker python-scriptet yygetSafeMove.py for å finne alle de riktige posisjonene. Her ikke kommet så langt at jeg har fått kontroll på posisjonene enda. Har en god plan på hvordan jeg skal organisere sjakkbrettet med transformasjons matriser. Slik at jeg uansett med hjelp av en lengde vil finne ut hvor brettet er selv om den har rotert seg. Jeg håper jeg bare trenger to punkter, dermed vil jeg ha et python-script som drar en linje mellom de to punktene og dermed kan opprette en 8x8 grid utfra det. Det er fordi brettet er kvadratisk med like lange sider. 
 <br>
 <br>
-<br>
 ## 7. 
 <br>
 ### Kalibrert brettet. 
