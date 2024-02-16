@@ -64,10 +64,12 @@ Bruker python-scriptet yygetSafeMove.py for å finne alle de riktige posisjonene
 <br>
 <br>
 <br>
-## 7. Kalibrert brettet. 
+## 7. 
+### Kalibrert brettet. 
 <br>
 Slettet mye kode. Ryddet opp i det meste av kode jeg har skrevet om sommeren. Ikke koblet til med USB enda. Trenger å optimalisere litt mer kode først. Har opprettet ett punkt hvor alt av bevegelser skal foregå rundt, slik at det aldri trenger å bli et problem med krasjing i andre objekter og at robotarmen krasjer nedi bordet. Opprettet en ny klasse som heter SafeVariableClass. Denne klassen inneholder ett punkt som man lagrer når man har fjernet bordet og ikke har plassert det tilbake hvor det stod i utgangspunktet. Dette er det eneste gitte punktet man trenger ¨tilføre denne klassen, resten ordner seg selv. Så koden begynner å bli veldig sikker. 
-
+<br>
+![image](https://github.com/jomartinsl/ChessPlayingRobot/assets/131768274/e1ff0153-8c49-4ca8-9ceb-6463d09d1c91)
 
 
 
