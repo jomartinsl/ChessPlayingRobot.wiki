@@ -81,5 +81,6 @@ Slettet mye kode. Ryddet opp i det meste av kode jeg har skrevet om sommeren. Ik
 Fikse ordentlige navn på klasser, som gir mening, fjern det som er "test" om det er ferdig. 
 <br>
 Få forbindelse mellom datamaskin og digitalt brett. Få skikk på chessMoveClass, optimaliser denne!
-
+<br>
+Slå sammen metoder, ikke ha unødvendig mange definisjoner på ting.
 
