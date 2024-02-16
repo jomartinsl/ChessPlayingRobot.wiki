@@ -17,4 +17,4 @@
 Gjøre punkt (2) og (3), mulig (4). **_Due 02.02.24_**
 
 ### Current priority:
-Gjøre punkt (4) og (5), **_Due 23.02.24_**
+Trenger assistanse på punkt (2), ellers bli ferdig med punkt (4) og (5), **_Due 23.02.24_**
