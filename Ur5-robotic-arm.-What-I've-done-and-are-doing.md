@@ -72,5 +72,14 @@ Slettet mye kode. Ryddet opp i det meste av kode jeg har skrevet om sommeren. Ik
 
 ![image](https://github.com/jomartinsl/ChessPlayingRobot/assets/131768274/e1ff0153-8c49-4ca8-9ceb-6463d09d1c91)
 
+<br>
+<br>
+## Neste gang:
+<br>
+- Rydde opp i mere kode i klassen MainforChessengine. Det samme gjelder chessMoveClass, som tidligere het "testChess". 
+<br>
+Fikse ordentlige navn på klasser, som gir mening, fjern det som er "test" om det er ferdig. 
+<br>
+Få forbindelse mellom datamaskin og digitalt brett. Få skikk på chessMoveClass, optimaliser denne!
 
 
