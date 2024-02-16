@@ -13,5 +13,8 @@
 * (12) Ved promotion, vite hvor dronning er, evt. løper, rook eller hest (0%)
 <br>
 
-### Current priotity:
+### Old priotity:
 Gjøre punkt (2) og (3), mulig (4). **_Due 02.02.24_**
+
+### Current priority:
+Gjøre punkt (4) og (5), **_Due 23.02.24_**
