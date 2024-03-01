@@ -85,7 +85,7 @@ Få forbindelse mellom datamaskin og digitalt brett. Få skikk på chessMoveClas
 Slå sammen metoder, ikke ha unødvendig mange definisjoner på ting.
 <br>
 
-### 8 
+### 8 01.03.2024
 <br>
 Her er linken til hvor man laster ned rabbitQueen, som skal skape forbindelse mellom brettet og datamaskinen.
 <br>
