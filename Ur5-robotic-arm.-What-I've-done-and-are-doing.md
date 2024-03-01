@@ -83,4 +83,11 @@ Fikse ordentlige navn på klasser, som gir mening, fjern det som er "test" om de
 Få forbindelse mellom datamaskin og digitalt brett. Få skikk på chessMoveClass, optimaliser denne!
 <br>
 Slå sammen metoder, ikke ha unødvendig mange definisjoner på ting.
+<br>
+
+### 8
+<br>
+Her er linken til hvor man laster ned rabbitQueen, som skal skape forbindelse mellom brettet og datamaskinen.
+<br>
+https://digitalgametechnology.com/faq/home-use-e-boards/can-i-use-the-dgt-e-board-with-windows
 
