@@ -91,3 +91,9 @@ Her er linken til hvor man laster ned rabbitQueen, som skal skape forbindelse me
 <br>
 https://digitalgametechnology.com/faq/home-use-e-boards/can-i-use-the-dgt-e-board-with-windows
 
+<br>
+Nå kan man spille sjakk med roboten igjen. Gripperen vil jo ikke gripe alle brikkene så man må flytte dem med handen av og til.
+<br>
+Laget en ny mappe som heter CPR_working_files hvor alle de fungerende nye filene ligger. Er begynt på en okkupanse grid som skal fortelle om posisjonen er opptatt eller ledig. Slik at roboten kan fjerne brikker som står der før han plasserer ned sin egen. 
+<br> Funksjonen heter "visual_board_to_binary_grid(visual_board):". Den tar inn brettet som innput og spytter ut en grid med enere og nullere.
+Denne må da fungere proposjonalt med resten av programmet som vil bli neste gangs oppgave. 
